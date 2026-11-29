@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-schema-token-minifier"
+version = "0.1.0"
+description = "Compresses verbose OpenAPI and MCP JSON Schemas by stripping redundant prose/examples, hoisting shared $defs, shortening descriptions, and reporting token savings"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+json-schema-token-minifier = "json_schema_token_minifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["json_schema_token_minifier*"]
